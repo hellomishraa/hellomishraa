@@ -14,7 +14,7 @@
 class Shantanu:
     title     = "AI / ML Engineer"
     believes  = ["all models are wrong", "some are shippable"]
-    trains_on = ["curiosity", "messy data", "chai", "unreasonable deadlines"]
+    trains_on = ["curiosity", "messy data", "coffee", "unreasonable deadlines"]
     speaks    = ["Python", "tensors", "a little C++", "sarcasm in stderr"]
     sleep     = float("nan")
 
